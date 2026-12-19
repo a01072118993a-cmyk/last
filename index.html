@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Road to Pro 3D Training</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <main id="game">
+    <header id="top"><div><span class="brand">NOVA</span><span class="sub">TRAINING FACILITY</span></div><div id="stages"></div><span id="clock">READY</span></header>
+    <section id="viewport">
+      <canvas id="scene" tabindex="0" aria-label="3D FPS 훈련장"></canvas>
+      <div id="hud"><div class="tag" id="mission">STAGE 01 / 03 <b>에임 훈련</b></div><div class="tag" id="stat">HITS 00</div></div>
+      <div id="instruction">훈련장 입장 준비</div>
+      <div id="crosshair" aria-hidden="true"><i></i><i></i><i></i><i></i><em></em></div>
+      <div id="hitmarker" aria-hidden="true">×</div>
+      <div id="banner" class="hidden"><small id="bannerSub"></small><strong id="bannerTitle"></strong><span id="bannerBody"></span></div>
+      <div id="startLayer"><div class="panel"><div class="kicker">NOVA / RECRUIT SELECTION</div><h1>3D TRAINING ROOM</h1><p>프로팀 입단을 위한 세 가지 미션을 수행하라.</p><div class="control">W A S D 이동 · 마우스 시점 · 좌클릭 사격</div><div class="control">마우스 잠금이 안 되면 마우스로 조준하고 우클릭 드래그 또는 방향키로 시점을 바꾸세요.</div><button id="start" type="button">훈련 시작 ▶</button><p id="error" role="alert"></p></div></div>
+      <div id="bottom"><span id="ammo">∞ / TRAINER</span><span id="mode">WASD · 마우스 · ESC</span></div>
+    </section>
+    <footer><span class="legend"><i class="red"></i>적군 / 표적 <i class="blue"></i>아군 <i class="green"></i>사격 신호</span><span id="scoreboard">AIM —　REACTION —　SENSE —</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body></html>
